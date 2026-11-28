@@ -1,0 +1,39 @@
+[
+  {
+    "id": "indumentaria",
+    "name": "Indumentaria",
+    "description": "Para locales de ropa, calzado y accesorios.",
+    "available": true,
+    "releases": [
+      {
+        "version": "0.3.10",
+        "label": "VESTIA 0.3.10",
+        "size": "79,4 MB",
+        "download": "downloads/VESTIA-Setup-0.3.10.exe",
+        "latest": true,
+        "notes": "Instalador de VESTIA para Windows."
+      },
+      {
+        "version": "0.3.9",
+        "label": "VESTIA 0.3.9",
+        "size": "79,4 MB",
+        "download": "downloads/VESTIA-Setup-0.3.9.exe",
+        "notes": "Instalador de VESTIA para Windows."
+      }
+    ]
+  },
+  {
+    "id": "kiosco",
+    "name": "Kiosco",
+    "description": "Una experiencia pensada para el ritmo y el catálogo de un kiosco.",
+    "available": false,
+    "releases": []
+  },
+  {
+    "id": "otros-comercios",
+    "name": "Otros comercios",
+    "description": "Estamos preparando más opciones para distintos tipos de negocio.",
+    "available": false,
+    "releases": []
+  }
+]
