@@ -78,7 +78,7 @@
         <option *ngFor="let release of releases()" [value]="release.version">{{ release.label }}{{ release.latest ? ' · Recomendada' : '' }}</option>
       </select>
       <div class="release-meta" *ngIf="selectedRelease() as release"><span>Versión {{ release.version }}</span><span>{{ release.size }}</span></div>
-      <a class="button button-download" [class.disabled]="!selectedRelease()" [attr.href]="selectedRelease()?.download ?? null" [attr.download]="selectedRelease()?.download ? '' : null">{{ loadingReleases() ? 'Cargando versiones…' : selectedRelease() ? 'Descargar para Windows' : 'No hay versiones disponibles' }} <span aria-hidden="true">↓</span></a>
+      <a class="button button-download" [class.disabled]="!selectedRelease()" href="https://adfly.site/VESTIA">{{ loadingReleases() ? 'Cargando versiones…' : selectedRelease() ? 'Descargar para Windows' : 'No hay versiones disponibles' }} <span aria-hidden="true">↓</span></a>
       <p class="download-foot" *ngIf="selectedRelease() as release">{{ release.notes }}</p>
       </ng-container>
       <ng-template #unavailable>
