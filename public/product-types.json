@@ -6,12 +6,12 @@
     "available": true,
     "releases": [
       {
-        "version": "0.3.16",
-        "label": "VESTIA 0.3.16",
+        "version": "0.3.23",
+        "label": "VESTIA 0.3.23",
         "size": "79,5 MB",
-        "download": "https://adfly.site/VESTIA_1",
+        "download": "https://www.mediafire.com/file/j0ko5zrdkly6bhf/VESTIA-Setup-0.3.23.exe/file",
         "latest": true,
-        "notes": "Versión más reciente para Windows con mejoras de SQLite y adaptación a pantallas chicas."
+        "notes": "Versión más reciente para Windows con mejoras de SQLite, comprobantes y actualización de la aplicación."
       }
     ]
   },
